@@ -1,0 +1,166 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+
+  <style>
+    .hero {
+      background-image: url("../assets/my_hero.png");
+      background-size: cover;
+      background-position: center;
+    }
+  </style>
+</head>
+
+<body class="font-sans bg-[#f7f2ed] text-[#3e2f2f]">
+
+<!-- NAVBAR -->
+<nav class="bg-white shadow-md py-4">
+    <div class="container mx-auto flex justify-between items-center px-4">
+        <span class="text-xl font-bold">My Portfolio</span>
+        <ul class="hidden md:flex space-x-6">
+            <li><a href="#home" class="hover:text-pink-400 transition-colors">Home</a></li>
+            <li><a href="#about" class="hover:text-pink-400 transition-colors">About</a></li>
+            <li><a href="#skills" class="hover:text-pink-400 transition-colors">Skills</a></li>
+            <li><a href="#contact" class="hover:text-pink-400 transition-colors">Contact</a></li>
+        </ul>
+        <button class="md:hidden text-2xl" id="menu-btn">&#9776;</button>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section id="home" class="hero h-[600px] flex items-center justify-center text-center text-black">
+    <div class="p-6">
+        <h1 class="text-4xl md:text-5xl font-bold mb-4">
+            Designing Ideas Into Reality
+        </h1>
+        <p class="text-lg md:text-xl">
+            A student exploring the world of web design and building responsive websites.
+        </p>
+    </div>
+</section>
+
+<!-- MY GOAL -->
+<section class="py-20 bg-white text-center">
+    <div class="container mx-auto px-4 max-w-3xl">
+        <h3 class="text-3xl font-bold mb-6">My Goal</h3>
+        <p class="text-lg text-gray-700 leading-relaxed">
+            My goal is to become a skilled front-end developer who creates 
+            modern, responsive, and user-friendly websites. 
+            I aim to continuously improve my coding and design skills 
+            while gaining real-world experience in web development.
+        </p>
+    </div>
+</section>
+
+<!-- ABOUT ME -->
+<section id="about" class="py-20 bg-pink-200">
+    <div class="container mx-auto px-4 flex flex-col md:flex-row items-start gap-10">
+        <div class="md:w-1/2 flex justify-center">
+            <img src="../assets/my_picture.png" alt="My Profile Photo" class="w-72 h-72 object-cover rounded-lg shadow-lg">
+        </div>
+        <div class="md:w-1/2">
+            <p class="text-3xl font-bold mb-2">
+                Hi, I’m <span class="text-[#3e2f2f]">Krizza Lorraine</span>
+            </p>
+            <h2 class="text-xl font-semibold mb-4 text-gray-700">
+                BSIS Student
+            </h2>
+            <p class="mb-6">
+                I am passionate about learning web design and currently working with Tailwind CSS to create responsive and user-friendly websites.
+                I focus on improving my web design skills and building user-friendly websites.
+            </p>
+            <a href="#skills" class="px-6 py-2 border-2 border-[#3e2f2f] text-[#3e2f2f] rounded hover:bg-[#3e2f2f] hover:text-white transition-colors">
+                View My Skills
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS / SERVICES -->
+<section id="skills" class="py-20 text-center">
+    <div class="container mx-auto px-4">
+        <h3 class="text-3xl font-bold mb-10">My Skills</h3>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-pink-200 rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform">
+                <img src="../assets/skill_1.png" alt="Web Design" class="h-64 w-full object-cover">
+                <div class="p-4">
+                    <h5 class="text-xl font-bold mb-2">Web Design</h5>
+                    <p>Creating clean and user-friendly website layouts.</p>
+                </div>
+            </div>
+            <div class="bg-pink-200 rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform">
+                <img src="../assets/skill_2.png" alt="Prototyping" class="h-64 w-full object-cover">
+                <div class="p-4">
+                    <h5 class="text-xl font-bold mb-2">Prototyping</h5>
+                    <p>Building interactive prototypes to visualize ideas.</p>
+                </div>
+            </div>
+            <div class="bg-pink-200 rounded-lg shadow-lg overflow-hidden hover:scale-105 transition-transform">
+                <img src="../assets/skill_3.png" alt="UI/UX Design" class="h-64 w-full object-cover">
+                <div class="p-4">
+                    <h5 class="text-xl font-bold mb-2">UI/UX Design</h5>
+                    <p>Designing user-centered interfaces for better usability.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- MY LEARNING JOURNEY -->
+<section class="py-20 bg-white text-center">
+    <div class="container mx-auto px-4">
+        <h3 class="text-3xl font-bold mb-4">My Learning Journey</h3>
+        <p class="mb-10 text-gray-600">
+            As a student, I continuously explore and improve my skills in web development and design.
+        </p>
+        <div class="grid md:grid-cols-3 gap-8">
+            <div class="bg-pink-200 p-6 rounded-lg shadow-md">
+                <h4 class="text-xl font-bold mb-3">Web Development</h4>
+                <p>Currently learning Tailwind CSS and building responsive websites to improve my front-end skills.</p>
+            </div>
+            <div class="bg-pink-200 p-6 rounded-lg shadow-md">
+                <h4 class="text-xl font-bold mb-3">UI/UX Exploration</h4>
+                <p>Studying user interface design principles and creating simple layout prototypes.</p>
+            </div>
+            <div class="bg-pink-200 p-6 rounded-lg shadow-md">
+                <h4 class="text-xl font-bold mb-3">Skill Improvement</h4>
+                <p>Practicing coding exercises and improving problem-solving abilities through academic projects.</p>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="py-20 bg-pink-200 text-center">
+    <div class="container mx-auto px-4">
+        <h3 class="text-3xl font-bold mb-6">Contact Me</h3>
+        <p class="mb-6">Feel free to reach out for collaboration, questions, or opportunities.</p>
+        <div class="flex flex-col md:flex-row justify-center gap-6 text-lg">
+            <p><strong>Email:</strong> <a href="mailto:lorraineamantemantiza@gmail.com" class="underline">lorraineamantemantiza2@gmail.com</a></p>
+            <p><strong>Contact Number:</strong> <a href="tel:+639512572789" class="underline">0951 257 2789</a></p>
+            <p><strong>Facebook:</strong> <a href="https://web.facebook.com/krizzalorraine.mantiza" target="_blank" class="underline">facebook.com/krizzalorraine.mantiza</a></p>
+        </div>
+    </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="bg-white py-10 text-center">
+    <p>© 2026 Krizza Lorraine</p>
+    <p>Personal Portfolio Website</p>
+</footer>
+
+<!-- Mobile Menu Toggle Script -->
+<script>
+    const menuBtn = document.getElementById('menu-btn');
+    const nav = document.querySelector('ul');
+
+    menuBtn.addEventListener('click', () => {
+        nav.classList.toggle('hidden');
+    });
+</script>
+
+</body>
+</html>
